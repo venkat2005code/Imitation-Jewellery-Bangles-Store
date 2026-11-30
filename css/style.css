@@ -625,3 +625,7 @@ a[href^="tel:"] { unicode-bidi: isolate; direction: ltr; }
   .contact { grid-template-columns: minmax(0, 400px) minmax(0, 1fr); gap: 56px; }
   .contact > .info { order: -1; align-self: start; }
 }
+
+/* LTR and theme buttons: always the same size and the same shape as each other */
+[data-dir-toggle], [data-theme-toggle] { flex: none !important; box-sizing: border-box; aspect-ratio: 1 / 1 !important; width: auto !important; min-width: 0 !important; padding-inline: 0 !important; display: inline-flex; align-items: center; justify-content: center; gap: 0; }
+[data-dir-toggle] { letter-spacing: 0; }
